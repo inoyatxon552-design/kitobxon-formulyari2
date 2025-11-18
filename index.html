@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>School Library</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="container">
+<header>
+<h1>School Library</h1>
+<nav>
+<button onclick="showSection('fiction')">Badiiy adabiyotlar</button>
+<button onclick="showSection('world')">Jahon adabiyoti</button>
+<button onclick="showSection('political')">Siyosiy adabiyotlar</button>
+</nav>
+</header>
+
+<main>
+<section id="fiction" class="book-section">
+<h2>Badiiy adabiyotlar</h2>
+<div class="book-grid">
+<div class="book-card"><img src="img/fiction1.jpg"><p>O'tkan kunlar</p></div>
+<div class="book-card"><img src="img/fiction2.jpg"><p>Kecha va kunduz</p></div>
+<div class="book-card"><img src="img/fiction3.jpg"><p>Mehrobdan chayon</p></div>
+</div>
+</section>
+
+<section id="world" class="book-section hidden">
+<h2>Jahon adabiyoti</h2>
+<div class="book-grid">
+<div class="book-card"><img src="img/world1.jpg"><p>Hamlet</p></div>
+<div class="book-card"><img src="img/world2.jpg"><p>Anna Karenina</p></div>
+<div class="book-card"><img src="img/world3.jpg"><p>Don Kixot</p></div>
+</div>
+</section>
+
+<section id="political" class="book-section hidden">
+<h2>Siyosiy adabiyotlar</h2>
+<div class="book-grid">
+<div class="book-card"><img src="img/pol1.jpg"><p>Geopolitika asoslari</p></div>
+<div class="book-card"><img src="img/pol2.jpg"><p>Siyosatshunoslik</p></div>
+<div class="book-card"><img src="img/pol3.jpg"><p>Davlat boshqaruvi</p></div>
+</div>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
